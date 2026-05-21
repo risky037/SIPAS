@@ -1,0 +1,8 @@
+export default function StatCard({ title, value, color }) {
+  return (
+    <div className="stat-card glass">
+      <h3>{title}</h3>
+      <h1 style={{ color }}>{value}</h1>
+    </div>
+  );
+}
